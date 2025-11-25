@@ -1,0 +1,9 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  raw_text: "This is a sample transcription about Ruby on Rails development."
+  summary: "A discussion about Rails development."
+
+two:
+  raw_text: "Another test transcription discussing web applications."
+  summary: ~
